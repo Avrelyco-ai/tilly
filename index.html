@@ -97,6 +97,26 @@ input[type=date]{-webkit-appearance:none;appearance:none;display:block;min-width
 .slot #in{display:grid;place-items:center}.slot{overflow:hidden}#in>div{width:100%;max-width:380px}#in .lg{width:72px;height:72px}#in h2{font-size:38px;letter-spacing:-.03em;margin:22px 0 6px}#in form{margin-top:26px}#in button{min-height:52px;font-size:17px}#in input{min-height:52px}#inE{color:#ff9db3;min-height:1.45em}
 #in.fout>div{animation:schud .35s}@keyframes schud{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}@media(prefers-reduced-motion:reduce){#in.fout>div{animation:none}}
 .lp{display:flex;gap:10px;align-items:center}.lp input{flex:1}#f-av .av{color:#04121f}
+/* maand op start */
+.kbx{container-type:inline-size}.ovk{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ovk button{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:0;text-align:left;border-radius:22px;padding:14px 16px;font-weight:400;line-height:1.3;min-width:0}
+.ovk .soft{font-size:14px}.ovk .num{font-size:clamp(20px,5.6vw,26px);font-weight:600;line-height:1.35;letter-spacing:-.02em;white-space:nowrap}.ovk .rd{color:var(--pink)}.ovk .gb{width:100%;height:8px;margin:6px 0 8px}
+.kal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin-top:20px}.kal .wd{color:var(--soft);font-size:13px;text-align:center;padding-bottom:3px}
+.kal .kd{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;min-height:80px;padding:5px 2px 6px;border-radius:14px;border:1px solid transparent;background:#ffffff08;font-weight:400;line-height:1.2;overflow:hidden;min-width:0;color:var(--soft)}
+.kal button.kd{background:var(--glass);border-color:var(--edge);color:var(--ink)}.kal .dn{font-size:13px;font-variant-numeric:tabular-nums;min-width:22px;height:22px;display:grid;place-items:center;border-radius:11px}
+.kal .nu .dn{background:#fff;color:#04121f;font-weight:700}.kal .ls{display:flex;justify-content:center}.kal .av{width:24px;height:24px;border-radius:8px;font-size:12px;box-shadow:0 0 0 2px #16223a}.kal .lr+.lr{margin-left:-9px}.kal em{display:none;font-style:normal}
+.kal .ls .lr:nth-child(n+3){display:none}.kal .bd{font-size:12px;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums;margin-top:auto}.kal .lo{font-size:11px;font-weight:700;color:#04121f;background:var(--mint);border-radius:7px;padding:1px 5px}
+.kal .soon{border-color:var(--pink)!important}.kal .soon .bd{color:var(--pink)}.kal .late{background:#ff6f9133!important}.kal .ok>*{opacity:.5}.kal .ok .bd{color:var(--mint);text-decoration:line-through}
+.kal [aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--mint);border-color:transparent}.kal .soon[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--pink)}
+#ovR .dgh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:26px 0 4px}#ovD{scroll-margin:20px 0 120px}#ovR h3{margin:0;font-size:18px;font-weight:600}#ovR h3::first-letter{text-transform:uppercase}
+.mb6{display:grid;gap:2px;margin-top:8px}.mb6 button{display:grid;grid-template-columns:38px minmax(0,1fr) 66px;gap:10px;align-items:center;border:0;background:none;padding:0 8px;min-height:44px;border-radius:12px;font-weight:400;text-align:left;color:var(--soft)}.mb6 .num{text-align:right}
+.mb6 i{display:block;height:14px;border-radius:7px;background:#ffffff26;min-width:14px}.mb6 [aria-pressed=true]{color:var(--ink);font-weight:600;background:#ffffff12}.mb6 [aria-pressed=true] i{background:var(--acc)}
+.it.rij{gap:10px}.rij .av{width:38px;height:38px;border-radius:12px;font-size:16px}.rij .rd,.dgh .rd{color:var(--pink);font-weight:600}
+.it.soon{border:1px solid var(--pink)!important;border-radius:20px;padding:4px 14px 4px 4px;margin:6px 0}.it.soon+.it{border-top-color:transparent}
+#mK{display:none}@keyframes flits{from{background:#7df3d240}}.flits{animation:flits 1.6s;border-radius:16px}
+@container(min-width:560px){.ovk .num{font-size:26px}.kal{gap:7px}.kal .kd{min-height:86px;align-items:flex-start;padding:7px 8px 8px}.kal .wd{text-align:left;padding-left:9px}.kal .av{width:28px;height:28px;border-radius:9px;font-size:13px}.kal .ls .lr:nth-child(3){display:block}.kal .bd{font-size:14px}.kal .lo{position:absolute;top:9px;right:8px}}
+@container(min-width:780px){.ovk{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@container(min-width:840px){.kal .kd{min-height:104px;padding:9px 10px 10px}.kal .wd{padding-left:12px}.kal .ls{flex-direction:column;gap:4px;width:100%}.kal .ls .lr,.kal .ls .lr:nth-child(3){display:flex;align-items:center;gap:7px;margin:0;min-width:0}.kal .av{width:22px;height:22px;border-radius:7px;font-size:11px;box-shadow:none}.kal em{display:block;font-size:13.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.kal .mr{color:var(--soft);width:100%;text-align:left;padding-left:29px}.kal .bd{font-size:15px;padding-top:4px}}
 #map b{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
 /* onderaan */
 .foot{position:fixed;left:14px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));max-width:460px;z-index:5}
@@ -133,7 +153,7 @@ window.LS=window.TILLY_DATA?(m=>{const w=()=>naar({type:'bewaar',data:JSON.strin
 .mac button:hover,.mac .btn:hover{background-color:#ffffff24}.mac .pri:hover,.mac #map button:hover,.mac #lm button:hover{filter:brightness(1.08)}
 .mac .bare{padding:0}.mac .ic{width:40px;height:40px;padding:0}
 .mac .sw,.mac .kx,.mac .st button{padding:0}.mac #yr{gap:6px;margin-inline:0;padding-inline:4px}.mac #yr button{flex:1 1 0;min-width:0;padding:0;font-size:13px}.mac #yr button:hover{background:none}.mac #yr .h>i{border-radius:10px}
-.mac .pay:nth-child(n+8){display:none}
+
 /* zijbalk */
 .mac .foot{inset:0 auto 0 0;width:236px;max-width:none;padding:calc(30px + env(safe-area-inset-top)) 14px 18px;background:#0a1222cc;border-right:1px solid #ffffff17}
 .mac .mb{display:flex;padding:6px 10px 22px;font-size:21px;letter-spacing:-.02em}.mac .mb .lg{width:34px;height:34px}
@@ -152,6 +172,12 @@ window.LS=window.TILLY_DATA?(m=>{const w=()=>naar({type:'bewaar',data:JSON.strin
 .mac .pay{flex:none;display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:0 12px;align-items:center;padding:9px 14px 9px 10px;border-radius:16px;width:100%}
 .mac .pay .av{grid-row:1/3;width:38px;height:38px;border-radius:12px;font-size:16px}.mac .pay b{margin:0;height:auto;grid-column:2;grid-row:1;white-space:nowrap;text-overflow:ellipsis}.mac .pay .num{margin:0;font-size:16px;grid-column:3;grid-row:1/3}.mac .pay .when{grid-column:2;grid-row:2;font-size:13px}
 .mac .note{border-radius:18px;padding:14px 16px}
+.mac #ov>.hd{margin:34px 0 14px}.mac main,.mac .top,.mac #dm{max-width:none}.mac [data-s=home]:not([hidden]){grid-template-columns:minmax(0,1fr) clamp(290px,26vw,480px)}.mac .note:last-child{margin-bottom:0}.mac #ov{grid-column:1/-1}.mac #ovR{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 44px;align-items:start}.mac #ovD{scroll-margin-bottom:24px}.mac .ovk button{padding:14px 18px;border-radius:20px}.mac .kal button.kd{min-height:80px;padding:5px 2px 6px;border-radius:14px}.mac .kal .av{width:24px;height:24px;border-radius:8px;font-size:12px}
+@container(min-width:560px){.mac .kal button.kd{min-height:86px;padding:7px 8px 8px}.mac .kal .av{width:28px;height:28px;border-radius:9px;font-size:13px}}
+.mac .rij .av{width:34px;height:34px;border-radius:11px;font-size:15px}.mac .mb6 button{min-height:36px;padding:0 8px}.mac .mb6 button:hover:not([aria-pressed=true]){background:#ffffff0f}.mac #mK{display:grid}.mac .kal button.kd:hover{background:#ffffff24}
+@container(min-width:840px){.mac .kal button.kd{min-height:104px;padding:9px 10px 10px}.mac .kal .av{width:22px;height:22px;border-radius:7px;font-size:11px}}
+.mac [data-s=cal]:not([hidden]){display:block}.mac [data-s=cal]>.ka{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 44px}.mac [data-s=cal]>.ka>*{grid-column:1}.mac [data-s=cal]>.ka>#yr{grid-column:2;grid-row:1/5;margin:0;align-self:end}.mac [data-s=cal]>.kb{margin-top:34px}
+.mac #mL{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 44px;align-items:start}.mac #mL .hd{margin-top:0}.mac #mL .sc+.sc{margin-top:34px}.mac #mL .k1:only-child{grid-column:1/-1;columns:2;column-gap:44px}.mac #mL .k1:only-child .hd{column-span:all}.mac #mL .it{break-inside:avoid}
 /* lijst */
 .mac .seg{max-width:460px}.mac #q{max-width:460px;height:40px}
 .mac #groups{columns:2 420px;column-gap:36px}.mac #groups>*{break-inside:avoid;display:block;margin:0;padding-top:16px}
@@ -196,6 +222,11 @@ window.LS=window.TILLY_DATA?(m=>{const w=()=>naar({type:'bewaar',data:JSON.strin
  <div class="hd"><h2>Komt eraan</h2><button data-go="cal">Agenda</button></div><div class="swipe" id="cards"></div>
  <div id="chkB" hidden><div class="hd"><h2>Kijk dit na</h2></div><div id="chk"></div></div>
  </div>
+ <div id="ov" hidden>
+ <div class="hd"><h2 id="ovT"></h2><button data-go="cal" data-ov>Agenda</button></div>
+ <div class="kbx"><div class="ovk" id="ovK"></div></div>
+ <div class="kbx"><div class="kal" id="ovC" role="group"></div></div><div id="ovR"><div id="ovD" aria-live="polite"></div><div class="mbx"><div class="dgh"><h3>Komende maanden</h3></div><div class="mb6" id="ovM" role="group" aria-label="Kies een maand"></div></div></div>
+ </div>
 </section>
 <section data-s="list" hidden>
  <div class="seg" id="seg" role="group" aria-label="Soort"><button data-f="abo">Abonnementen</button><button data-f="vast">Vaste kosten</button><button data-f="off">Gestopt</button></div>
@@ -205,7 +236,7 @@ window.LS=window.TILLY_DATA?(m=>{const w=()=>naar({type:'bewaar',data:JSON.strin
  <div class="ka">
  <div class="mv"><h2 id="mT"></h2><div class="row"><button class="ic" id="mP" aria-label="Vorige maand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button><button class="ic" id="mN" aria-label="Volgende maand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button></div></div>
  <div class="big" id="mA" aria-live="polite" style="font-size:clamp(50px,14vw,92px);margin-top:6px"></div><p class="soft" id="mS" role="status" style="margin-top:6px"></p>
- <div id="yr" role="group" aria-label="Kies een maand"></div><div class="leg" id="leg"></div></div><div class="kb"><div id="mL"></div></div>
+ <div id="yr" role="group" aria-label="Kies een maand"></div><div class="leg" id="leg"></div></div><div class="kbx"><div class="kal" id="mK" role="group" aria-label="Kalender"></div></div><div class="kb"><div id="mL"></div></div>
 </section>
 <section data-s="loon" hidden>
  <div class="ka">
@@ -333,10 +364,13 @@ function tree(v,X,Y,W,H){const out=[],tot=v.reduce((a,b)=>a+b,0),q=v.map(a=>a*W*
     if(W<=H){Y+=th;H-=th}else{X+=th;W-=th}i=n}return out}
 const MAC=()=>window.TILLY_MAC&&innerWidth>=860;
 window.tillyDoe=k=>{if(document.documentElement.classList.contains('slot'))return;if($('wel')&&!$('wel').hidden)return;if(k==='nieuw'){if(!document.querySelector('dialog[open]'))$('add').click();return}document.querySelectorAll('dialog[open]').forEach(d=>d.close());go(k==='zoek'?'list':k);if(k==='zoek')$('q').focus()};
+/* Mac: evenveel kaartjes als er plaats is, en de vakken lopen even ver door als de kolom rechts */
+function macH(){const C=[...$('cards').querySelectorAll('.pay')],H0=Math.min(620,Math.max(300,innerHeight-430));if(!C.length||!C[0].offsetHeight)return H0;const m=$('map');m.style.height='300px';const L=m.parentElement,R=$('cards').parentElement;C.forEach(c=>c.style.display='grid');const st=C.length>1?C[1].offsetTop-C[0].offsetTop:64,vast=L.offsetHeight-m.offsetHeight,rest=R.offsetHeight-C.length*st,n=Math.max(4,Math.min(C.length,Math.floor((vast+H0-rest)/st)));C.forEach((c,i)=>c.style.display=i<n?'':'none');return Math.max(300,Math.min(860,R.offsetHeight-vast))}
+let rh=innerHeight;addEventListener('resize',()=>{if(MAC()&&rh!==innerHeight){rh=innerHeight;map()}});
 const regels=(w,h,l)=>{const s=w<112||h<76;return Math.max(1,Math.floor((h-6-(s?18:24)-(s?20:22)-(l?(s?32:40):0))/(s?15:17.5)))};
-function map(){const l=subs(),W=$('map').clientWidth;if(!W)return;const H=!l.length?0:MAC()?Math.min(620,Math.max(300,innerHeight-430)):W>700?320:Math.min(540,Math.max(200,l.length*46));$('map').style.height=H+'px';
+function map(){const l=subs(),W=$('map').clientWidth;if(!W)return;const H=!l.length?0:MAC()?macH():W>700?320:Math.min(540,Math.max(200,l.length*46));$('map').style.height=H+'px';
   const mx=l.length?pm(l[0]):1,R=tree(l.map(x=>Math.max(pm(x),mx*.36)),0,0,W+6,H+6);
-  $('map').innerHTML=l.map((x,i)=>{const[a,b,w,h]=R[i];return `<button data-t="${esc(x.id)}" class="${w<112||h<76?'s':''}" aria-pressed="${!off.has(x.id)}" style="left:${a.toFixed(1)}px;top:${b.toFixed(1)}px;width:${(w-6).toFixed(1)}px;height:${(h-6).toFixed(1)}px;background:color-mix(in srgb,#7df3d2 ${Math.round(pm(x)/mx*100)}%,#8cc4ff)">${w>=66&&h>=98&&img(x)?`<span class="tn"><i class="tl${LG[site(x)]?" ok":""}">${img(x)}</i><b lang="nl" style="-webkit-line-clamp:${regels(w,h,1)}">${esc(x.name)}</b></span>`:`<b lang="nl" style="-webkit-line-clamp:${regels(w,h,0)}">${esc(x.name)}</b>`}<span class="num">${eur(pm(x))}</span></button>`}).join('')}
+  $('map').innerHTML=l.map((x,i)=>{const[a,b,w,h]=R[i];return `<button data-t="${esc(x.id)}" class="${w<112||h<76?'s':''}" aria-pressed="${!off.has(x.id)}" style="left:${a.toFixed(1)}px;top:${b.toFixed(1)}px;width:${(w-6).toFixed(1)}px;height:${(h-6).toFixed(1)}px;background:color-mix(in srgb,#7df3d2 ${Math.round(pm(x)/mx*100)}%,#8cc4ff)">${w>=66&&h>=(w<112?98:110)&&img(x)?`<span class="tn"><i class="tl${LG[site(x)]?" ok":""}">${img(x)}</i><b lang="nl" style="-webkit-line-clamp:${regels(w,h,1)}">${esc(x.name)}</b></span>`:`<b lang="nl" style="-webkit-line-clamp:${regels(w,h,0)}">${esc(x.name)}</b>`}<span class="num">${eur(pm(x))}</span></button>`}).join('')}
 const item=(x,mid,left,right,cls='')=>`<div class="it ${cls}">${left}<button class="o bare" data-id="${esc(x.id)}">${left?'':av(x)}<span class="t"><b>${esc(x.name)}</b><small>${esc(mid)}</small></span></button>${right}</div>`;
 function list(){const s=$('q').value.trim().toLowerCase(),L=items.filter(x=>(flt==='off'?!on(x):on(x)&&(flt==='abo'?x.cat==='abo':x.cat!=='abo'))&&(!s||x.name.toLowerCase().includes(s)));
   document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===flt));
@@ -351,9 +385,8 @@ function month(){const m=vm||defM(),t=now(),l=dues(m).sort((a,b)=>a.d-b.d),T=tt(
   $('yr').innerHTML=Y.map(y=>{const n=y.d.toLocaleDateString('nl-BE',{month:'short'}).replace('.','');return `<button data-m="${y.k}" aria-pressed="${y.k===ym(m)}" aria-label="${esc(n)}, ${eur(y.T)}"><span class="h"><i style="height:${(y.T/mx*100).toFixed(0)}%"><i style="height:${y.T?(y.P/y.T*100).toFixed(0):0}%"></i></i></span>${esc(n)}</button>`}).join('');
   if(lastM!==ym(m)&&tab==='cal'){const w=$('yr'),b=w.querySelector('[aria-pressed=true]');if(b){const p=b.offsetLeft-w.offsetLeft;if(p<w.scrollLeft||p+b.offsetWidth>w.scrollLeft+w.clientWidth)w.scrollLeft=p-w.clientWidth/2+b.offsetWidth/2}lastM=ym(m)}
   $('leg').innerHTML=l.length?`<div><span class="soft">Totaal</span><b class="num">${eur(T)}</b></div><div><span class="soft">Betaald</span><b class="num">${eur(P)}</b></div>`:'';
-  const row=o=>item(o.x,`${short(o.d)}${!paid(o)&&o.d<t?', datum voorbij':o.x.per===1?'':', '+PER[o.x.per]}`,`<label class="ck"><input type="checkbox" data-p="${esc(o.x.id)}" data-k="${o.key}"${paid(o)?' checked':''} aria-label="${esc(o.x.name)} betaald"></label>`,`<span class="num">${eur(mine(o.x))}</span>`,paid(o)?'off':'');
-  const sec=(h,g)=>g.length?`<div class="hd"><h2>${h}</h2><span class="soft num">${eur(tt(g))}</span></div>${g.map(row).join('')}`:'';
-  $('mL').innerHTML=sec(`Alleen in ${mn}`,l.filter(o=>o.x.per!==1))+sec('Elke maand',l.filter(o=>o.x.per===1))}
+  const sec=(h,g)=>g.length?`<div class="sc"><div class="hd"><h2>${h}</h2><span class="soft num">${eur(tt(g))}</span></div>${g.map(rij).join('')}</div>`:'',zo=l.filter(rood),re=l.filter(o=>!rood(o));$('mK').innerHTML=l.length?kal(m,null,'ad'):'';
+  const e1=sec('Komt eraan',zo)+sec(`Alleen in ${mn}`,re.filter(o=>o.x.per!==1)),e2=sec('Elke maand',re.filter(o=>o.x.per===1));$('mL').innerHTML=(e1?`<div class="k1">${e1}</div>`:'')+(e2?`<div class="k1">${e2}</div>`:'')}
 function saves(){const l=subs().filter(x=>off.has(x.id)),S=sum(l);$('sv').hidden=!l.length;if(l.length)$('save').innerHTML=`<b>${eur(S)} minder per maand</b><br>${eur(S*12)} per jaar`}
 function render(){const A=subs(),S=sum(A.filter(x=>off.has(x.id))),a=sum(A),V=sum(items.filter(x=>on(x)&&x.per&&x.cat!=='abo'));
   $('tot').innerHTML=bigE(a-S);$('sub').textContent=items.length?`per maand voor ${A.filter(x=>!off.has(x.id)).length} abonnementen`:'Nog niets in je lijst. Tik op + of laad je gegevens in bij Import.';
@@ -362,7 +395,7 @@ function render(){const A=subs(),S=sum(A.filter(x=>off.has(x.id))),a=sum(A),V=su
   const ch=items.filter(x=>x.check);$('chkB').hidden=!ch.length;document.querySelector('.nav [data-go=home]').classList.toggle('dot',!!ch.length);
   $('chk').innerHTML=ch.map(x=>`<div class="note"><b>${esc(x.name)}, ${eur(x.amount)}</b><p>${esc(x.check)}</p><div class="act"><button data-ok="${esc(x.id)}">Nagekeken</button><button data-id="${esc(x.id)}">Openen</button></div></div>`).join('');
   $('yearT').innerHTML=[['Abonnementen per maand',a],['Vaste kosten per maand',V],['Samen per maand',a+V],['Samen per jaar',(a+V)*12]].map(([k,v])=>`<div><span class="soft">${k}</span><b class="num">${eur(v)}</b></div>`).join('');
-  map();list();month();saves();loon();week();meld();if($('det').open&&open)detail(items.find(x=>x.id===open))}
+  list();month();saves();loon();week();map();meld();if($('det').open&&open)detail(items.find(x=>x.id===open))}
 function go(s,top=true){tab=s;document.querySelectorAll('[data-s]').forEach(e=>e.hidden=e.dataset.s!==s);document.querySelectorAll('.nav button').forEach(b=>b.dataset.go===s?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
   $('ttl').textContent={home:window.TILLY_MAC?'Start':'Tilly',list:'Lijst',cal:'Agenda',loon:'Loondag',more:'Import en totalen'}[s];if(items.length){map();lastM='';month()}if(s==='loon')loon(true);if(top)scrollTo(0,0)}
 /* detail */
@@ -431,11 +464,37 @@ function keep(){clearTimeout(ptm);ptm=setTimeout(()=>{ptm=0;send().catch(()=>{})
 async function fix(){const c=L;plan={...plan,hist:{...(plan.hist||{}),[c.k]:{amount:c.amt,exp:c.exp,save:c.save,parts:c.parts,later:c.later,used:c.used}},save:c.save};clearTimeout(ptm);ptm=0;loon();week();await send().catch(()=>{})}
 for(const[i,f]of[['l-rate',e=>{plan.rate=val(e.value)}],['l-h',e=>wg('h',val(e.value))],['l-bank',e=>wg('bank',val(e.value))],['l-cash',e=>wg('cash',val(e.value))],['l-rest',e=>wg('rest',val(e.value))],['l-split',e=>{plan.split=+e.value}],...[0,1].flatMap(i=>['name','start','target','floor'].map(f=>[`g${i}-${f}`,e=>{const G=(plan.goals||DG).map(g=>({...g}));G[i][f]=f==='name'?e.value.trim():val(e.value)-(f==='start'?L.G[i].add:0);plan.one=eenP();plan.goals=G}])),['l-save',e=>{plan.save=+e.value;plan.auto=false}],['l-live',e=>{plan.live=val(e.value);plan.auto=true}]])$(i).addEventListener('input',e=>{f(e.target);keep();loon()});
 $('l-date').addEventListener('change',e=>{const d=pd(e.target.value);if(!d)return;plan.date=iso(d);plan.day=d.getDate();keep();loon()});
+/* de maand op start */
+let om=null,od=null;
+const dlang=d=>d.toLocaleDateString('nl-BE',{day:'numeric',month:'long'}),rood=o=>!paid(o)&&days(o.d)<=3;
+const rij=o=>{const n=days(o.d),r=rood(o),w=o.x.per===1?'':', '+PER[o.x.per];return `<div class="it rij${paid(o)?' off':''}${r?' soon':''}" data-dag="${iso(o.d)}"><label class="ck"><input type="checkbox" data-p="${esc(o.x.id)}" data-k="${o.key}"${paid(o)?' checked':''} aria-label="${esc(o.x.name)} betaald"></label><button class="o bare" data-id="${esc(o.x.id)}">${av(o.x)}<span class="t"><b>${esc(o.x.name)}</b><small>${r?`<span class="rd">${n<0?'datum voorbij':when(o.d)}</span>, `:''}${short(o.d)}${w}</small></span></button><span class="num">${eur(mine(o.x))}</span></div>`};
+function kal(m,sel,at){const t=iso(now()),y=m.getFullYear(),k=m.getMonth(),D={},c=items.length?calc():null;dues(m).forEach(o=>(D[iso(o.d)]=D[iso(o.d)]||[]).push(o));
+  let L='';if(c&&c.amt>0){const i=(y-c.P.getFullYear())*12+k-c.P.getMonth();if(i>=0)L=iso(i?addM(c.P,i):c.P)}
+  let h=['ma','di','wo','do','vr','za','zo'].map(d=>`<span class="wd" aria-hidden="true">${d}</span>`).join('')+'<span></span>'.repeat((m.getDay()+6)%7);
+  for(let d=1,n=new Date(y,k+1,0).getDate();d<=n;d++){const e=new Date(y,k,d),i=iso(e),l=(D[i]||[]).sort((a,b)=>mine(b.x)-mine(a.x)),lo=i===L?'<span class="lo">Loon</span>':'',dn=`<span class="dn">${d}</span>`,nu=i===t?' nu':'';
+    if(!l.length){h+=`<div class="kd${nu}">${dn}${lo}</div>`;continue}const op=l.filter(o=>!paid(o)),r=op.some(rood);
+    h+=`<button class="kd${nu}${!op.length?' ok':r?' soon':''}${r&&days(e)<0?' late':''}" data-${at}="${i}"${sel?` aria-pressed="${sel===i}"`:''} aria-label="${esc(`${dlang(e)}, ${l.length} ${l.length===1?'betaling':'betalingen'}, ${eur(tt(l))}${op.length?'':', betaald'}`)}">${dn}${lo}<span class="ls">${l.slice(0,3).map(o=>`<span class="lr">${av(o.x)}<em>${esc(o.x.name)}</em></span>`).join('')}${l.length>3?`<em class="mr">+${l.length-3} meer</em>`:''}</span><span class="bd">${'€\u00a0'+Math.round(tt(op.length?op:l)).toLocaleString('nl-BE')}</span></button>`}
+  return h}
+function maand(){$('ov').hidden=!items.length;if(!items.length)return;const m=om||defM(),t=now(),mn=m.toLocaleDateString('nl-BE',{month:'long'}),l=dues(m).sort((a,b)=>a.d-b.d),T=tt(l),P=tt(l.filter(paid)),ex=l.filter(o=>o.x.per!==1).sort((a,b)=>mine(b.x)-mine(a.x)),c=calc(),kort=c.free<-.005;
+  $('ovT').textContent=mn[0].toUpperCase()+mn.slice(1)+' in beeld';
+  const tg=(go,k,v,s,r='',b='')=>`<button data-go="${go}"${go==='cal'?' data-ov':''}><span class="soft">${k}</span><span class="num${r}">${v}</span>${b}<span class="soft">${s}</span></button>`;
+  $('ovK').innerHTML=tg('cal','Nog te betalen',eur(Math.max(0,T-P)),`${eur(P)} van ${eur(T)} betaald`,'',`<div class="gb"><i style="width:${T?P/T*100:0}%"></i></div>`)
+    +(ex.length?tg('cal',`Extra in ${mn}`,eur(tt(ex)),`Komt niet elke maand. ${ex.length>1?'Het grootste is ':''}${esc(ex[0].x.name)}.`):tg('cal','Een gewone maand',eur(T),`Geen extra rekeningen in ${mn}.`))
+    +(c.amt>0?tg('loon',kort?'Je komt tekort':'Vrij te besteden',eur(Math.abs(c.free)),`Van je loon op ${dlang(c.P)}, na je rekeningen${c.save?' en sparen':''}.`,kort?' rd':'')+(c.save?tg('loon','Opzij om te sparen',eur(c.save),`Naar ${esc(eenP()?c.G[0].name||'je spaarpot':(c.G[0].name||'pot 1')+' en '+(c.G[1].name||'pot 2'))}.`):''):tg('loon','Je loon','Nog leeg','Vul je uren in, dan zie je wat je vrij hebt.'));
+  const dg=[...new Set(l.map(o=>iso(o.d)))];if(!dg.includes(od))od=dg.find(d=>l.some(o=>iso(o.d)===d&&!paid(o)&&o.d>=t))||dg[0]||null;
+  $('ovC').setAttribute('aria-label','Betalingen in '+mn);$('ovC').innerHTML=kal(m,od||'-','od');
+  const q=l.filter(o=>iso(o.d)===od);$('ovD').innerHTML=q.length?`<div class="dgh"><h3>${pd(od).toLocaleDateString('nl-BE',{weekday:'long',day:'numeric',month:'long'})}</h3><b class="num">${eur(tt(q))}</b></div>${q.map(rij).join('')}`:`<p class="soft" style="margin-top:26px">Geen betalingen in ${mn}.</p>`;
+  const Y=Array.from({length:6},(_,i)=>{const b=defM(),d=new Date(b.getFullYear(),b.getMonth()+i,1);return{d,T:tt(dues(d))}}),mx=Math.max(1,...Y.map(y=>y.T));
+  $('ovM').innerHTML=Y.map(y=>`<button data-om="${ym(y.d)}" aria-pressed="${ym(y.d)===ym(m)}"><span>${y.d.toLocaleDateString('nl-BE',{month:'short'}).replace('.','')}</span><i style="width:${(y.T/mx*100).toFixed(1)}%"></i><span class="num">${r0(y.T)}</span></button>`).join('')}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const D=b.dataset,fo=s=>document.querySelector(s)?.focus({preventScroll:true});
+  if(D.od){od=D.od;maand();fo(`[data-od="${D.od}"]`);$('ovD').scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}else if(D.om){const[y,k]=D.om.split('-');om=new Date(+y,k-1,1);od=null;maand();fo(`[data-om="${D.om}"]`)}
+  else if('ov'in D)vm=om;
+  else if(D.ad){const r=[...document.querySelectorAll(`#mL [data-dag="${D.ad}"]`)];r[0]?.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});r.forEach(x=>{x.classList.remove('flits');x.offsetWidth;x.classList.add('flits')})}});
 /* aankopen van deze week */
 const PK='tilly-aankopen',koop=()=>{try{return JSON.parse(LS.getItem(PK))||[]}catch{return[]}},zet=a=>LS.setItem(PK,JSON.stringify(a.slice(-1500)));
 const maandag=()=>{const t=now();return new Date(t.getFullYear(),t.getMonth(),t.getDate()-(t.getDay()+6)%7)},kd=x=>new Date(x.date),dezeW=()=>koop().filter(x=>kd(x)>=maandag()).sort((a,b)=>kd(b)-kd(a));
 window.tillyAdd=a=>{const k=koop(),s=new Set(k.map(x=>x.id));let n=0;a.forEach(x=>{if(!s.has(x.id)&&x.amount>0){s.add(x.id);k.push({id:x.id,amount:+x.amount,merchant:String(x.merchant||'Onbekend'),date:x.date});n++}});if(n){zet(k);week()}return true};
-function week(){const c=calc(),B=items.length&&c.amt>0?Math.max(0,c.free/c.weeks):0,U=dezeW().reduce((s,x)=>s+x.amount,0),voor=now()<c.P,w=$('wk');w.hidden=!items.length||(!B&&!U);if(w.hidden)return;const rest=B-U;w.classList.toggle('op',!voor&&rest<0);
+function week(){maand();const c=calc(),B=items.length&&c.amt>0?Math.max(0,c.free/c.weeks):0,U=dezeW().reduce((s,x)=>s+x.amount,0),voor=now()<c.P,w=$('wk');w.hidden=!items.length||(!B&&!U);if(w.hidden)return;const rest=B-U;w.classList.toggle('op',!voor&&rest<0);
   w.innerHTML=voor||!B?`<span class="soft">Deze week uitgegeven</span><div class="num">${eur(U)}</div><span class="soft">${B?`Je weekbudget van ${r0(B)} start op ${c.P.toLocaleDateString('nl-BE',{day:'numeric',month:'long'})}.`:'Vul je loon in voor een weekbudget.'}</span>`:`<div class="wr"><span class="soft">${rest<0?'Deze week te veel uitgegeven':'Deze week nog'}</span><span class="soft num" style="font-size:16px;color:var(--soft);font-weight:400">van ${r0(B)}</span></div><div class="num">${eur(Math.abs(rest))}</div><div class="gb"><i style="width:${Math.max(0,Math.min(100,rest/B*100))}%"></i></div><span style="color:var(--mint);font-weight:600">Bekijk je aankopen</span>`;
   if($('det').open&&$('kF'))weekD()}
 function weekD(){open=null;const l=dezeW();$('dB').innerHTML=`<div class="dh"><h2>Deze week</h2>${X}</div><div class="big" style="font-size:56px">${bigE(l.reduce((s,x)=>s+x.amount,0))}</div><p class="soft" style="margin:8px 0 4px">${l.length?`${l.length} ${l.length===1?'aankoop':'aankopen'} sinds maandag`:'Nog geen aankopen deze week.'}</p>
@@ -480,7 +539,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('button');i
   else if(b.id==='reset'){off.clear();$('det').close();render()}
   }catch{fail()}});
 document.addEventListener('change',async e=>{const c=e.target,i=c.dataset?.p;if(!i)return;const k=c.dataset.k,x=items.find(q=>q.id===i);if(!x)return;const p={...(x.paid||{})};c.checked?p[k]=iso(now()):delete p[k];
-  try{await put({...x,paid:p});document.querySelector(`[data-p="${CSS.escape(i)}"][data-k="${k}"]`)?.focus({preventScroll:true})}catch{c.checked=!c.checked;$('mS').textContent='Bewaren lukte niet. Probeer opnieuw.'}});
+  try{await put({...x,paid:p});[...document.querySelectorAll(`[data-p="${CSS.escape(i)}"][data-k="${k}"]`)].find(e=>e.offsetParent)?.focus({preventScroll:true})}catch{c.checked=!c.checked;$('mS').textContent='Bewaren lukte niet. Probeer opnieuw.'}});
 for(const[i,v]of[['potX',true],['potP',false]])$(i).onclick=()=>{plan.one=v;keep();loon();if(!v)$('g1n').closest('.box').scrollIntoView({block:'center'})};
 let rw=innerWidth;addEventListener('resize',()=>{if(rw!==innerWidth){rw=innerWidth;map();loon()}});
 /* CSV */
@@ -575,7 +634,7 @@ $('ilO').onclick=tillySlot;rest(true);$('ilN').value=naam()})();
 </script>
 <script>
 /* updates */
-if(window.TILLY_DATA)(()=>{const $=i=>document.getElementById(i),nr='1.3';let wacht=null;if(nr)$('upT').textContent=`Je hebt versie ${nr}. Tilly kijkt bij het opstarten zelf of er iets nieuws is.`;
+if(window.TILLY_DATA)(()=>{const $=i=>document.getElementById(i),nr='1.4';let wacht=null;if(nr)$('upT').textContent=`Je hebt versie ${nr}. Tilly kijkt bij het opstarten zelf of er iets nieuws is.`;
 const T={nieuw:['Er is een nieuwe Tilly',0,1],bezig:['Bijwerken',"Even geduld, dit duurt een paar seconden.",0],actueel:['Je bent mee','Je hebt de nieuwste versie.',0],dmg:['Er is een nieuwe Tilly','Deze keer moet je de app zelf opnieuw installeren. Vraag de nieuwe versie aan wie je Tilly gaf.',0],fout:['Dat lukte niet','Kijk of je internet hebt en probeer het straks opnieuw.',0],later:['Nog even wachten','De update staat bijna klaar. Probeer het over vijf minuten opnieuw.',0]};
 window.tillyUpdate=m=>{if(document.documentElement.classList.contains('slot')){wacht=m;return}const t=T[m.soort];if(!t)return;$('upH').textContent=t[0];$('upP').textContent=m.tekst||t[1];$('upJ').hidden=!t[2];$('upN').hidden=m.soort==='bezig';$('upN').textContent=t[2]?'Later':'Sluiten';if(!$('upd').open){if(m.soort==='nieuw'&&document.querySelector('dialog[open]')){wacht=m;return}$('upd').showModal()}};
 window.tillyNaLogin=()=>{if(wacht){const m=wacht;wacht=null;tillyUpdate(m)}};
