@@ -545,7 +545,7 @@ $('ilO').onclick=tillySlot;rest(true);$('ilN').value=naam()})();
 </script>
 <script>
 /* updates */
-if(window.TILLY_DATA)(()=>{const $=i=>document.getElementById(i),nr=window.TILLY_VERSIE;let wacht=null;if(nr)$('upT').textContent=`Je hebt versie ${nr}. Tilly kijkt bij het opstarten zelf of er iets nieuws is.`;
+if(window.TILLY_DATA)(()=>{const $=i=>document.getElementById(i),nr='1.1';let wacht=null;if(nr)$('upT').textContent=`Je hebt versie ${nr}. Tilly kijkt bij het opstarten zelf of er iets nieuws is.`;
 const T={nieuw:['Er is een nieuwe Tilly',0,1],bezig:['Bijwerken',"Even geduld, dit duurt een paar seconden.",0],actueel:['Je bent mee','Je hebt de nieuwste versie.',0],dmg:['Er is een nieuwe Tilly','Deze keer moet je de app zelf opnieuw installeren. Vraag de nieuwe versie aan wie je Tilly gaf.',0],fout:['Dat lukte niet','Kijk of je internet hebt en probeer het straks opnieuw.',0],later:['Nog even wachten','De update staat bijna klaar. Probeer het over vijf minuten opnieuw.',0]};
 window.tillyUpdate=m=>{if(document.documentElement.classList.contains('slot')){wacht=m;return}const t=T[m.soort];if(!t)return;$('upH').textContent=t[0];$('upP').textContent=m.tekst||t[1];$('upJ').hidden=!t[2];$('upN').hidden=m.soort==='bezig';$('upN').textContent=t[2]?'Later':'Sluiten';if(!$('upd').open){if(m.soort==='nieuw'&&document.querySelector('dialog[open]')){wacht=m;return}$('upd').showModal()}};
 window.tillyNaLogin=()=>{if(wacht){const m=wacht;wacht=null;tillyUpdate(m)}};
