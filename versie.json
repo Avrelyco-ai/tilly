@@ -1,7 +1,7 @@
 {
- "versie": 6,
+ "versie": 7,
  "schil": 1,
- "sha256": "49756436eedae466a8e02938f3f9d2737f4b6f9d802bfa3c7c1311fd1442cf4e",
- "tekst": "Versie 1.4\nOp Start zie je nu de hele maand: een kalender, wat je nog moet betalen en wat je vrij hebt.\nIn de Agenda staat wat eraan komt bovenaan in het rood.\nOp de Mac gebruikt Tilly de volle breedte.",
- "naam": "1.4"
+ "sha256": "a6ada9f3aaac9d060a2df17df2be671637c0991ecc3dedbc10794f637b011b56",
+ "tekst": "Versie 1.5\nOp Start staan de maanden nu in een strook onder de titel, een heel jaar ver. Schuif opzij of gebruik de pijltjes. Klik op een maand en alles eronder springt mee.",
+ "naam": "1.5"
 }

@@ -109,13 +109,18 @@ input[type=date]{-webkit-appearance:none;appearance:none;display:block;min-width
 .kal .soon{border-color:var(--pink)!important}.kal .soon .bd{color:var(--pink)}.kal .late{background:#ff6f9133!important}.kal .ok>*{opacity:.5}.kal .ok .bd{color:var(--mint);text-decoration:line-through}
 .kal [aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--mint);border-color:transparent}.kal .soon[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--pink)}
 #ovR .dgh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:26px 0 4px}#ovD{scroll-margin:20px 0 120px}#ovR h3{margin:0;font-size:18px;font-weight:600}#ovR h3::first-letter{text-transform:uppercase}
-.mb6{display:grid;gap:2px;margin-top:8px}.mb6 button{display:grid;grid-template-columns:38px minmax(0,1fr) 66px;gap:10px;align-items:center;border:0;background:none;padding:0 8px;min-height:44px;border-radius:12px;font-weight:400;text-align:left;color:var(--soft)}.mb6 .num{text-align:right}
-.mb6 i{display:block;height:14px;border-radius:7px;background:#ffffff26;min-width:14px}.mb6 [aria-pressed=true]{color:var(--ink);font-weight:600;background:#ffffff12}.mb6 [aria-pressed=true] i{background:var(--acc)}
+.ovk>:nth-child(3):last-child{grid-column:1/-1}.kw{display:inline-grid;perspective:420px;white-space:nowrap;vertical-align:baseline}.kw>span{grid-area:1/1;justify-self:start;transform-origin:50% 50% -.62em;backface-visibility:hidden;-webkit-backface-visibility:hidden;will-change:transform}
+.mw{display:flex;align-items:stretch;padding:4px;margin-bottom:12px;border-radius:20px;background:#0000004d;border:1px solid var(--edge);overflow:hidden}.mw>button{display:none}
+.mst{flex:1;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 10px)/5.45);gap:2px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;border-radius:16px;position:relative}.mst::-webkit-scrollbar{display:none}.mst button{scroll-snap-align:start}
+.mst button{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;align-content:center;gap:5px;border:0;background:none;border-radius:16px;padding:8px 5px;min-height:62px;font-weight:500;color:var(--soft);line-height:1.15;font-size:14px}.mst b{font-weight:inherit}.mst .num{font-size:12px;white-space:nowrap;order:3}
+.mst i{display:block;width:100%;height:7px;border-radius:4px;background:#ffffff14;overflow:hidden}.mst i u{display:block;height:100%;border-radius:4px;background:#ffffff5c;min-width:7px}
+.mst [aria-pressed=true]{background:#ffffff24;color:var(--ink);font-weight:700}.mst [aria-pressed=true] i u{background:var(--acc)}
 .it.rij{gap:10px}.rij .av{width:38px;height:38px;border-radius:12px;font-size:16px}.rij .rd,.dgh .rd{color:var(--pink);font-weight:600}
 .it.soon{border:1px solid var(--pink)!important;border-radius:20px;padding:4px 14px 4px 4px;margin:6px 0}.it.soon+.it{border-top-color:transparent}
 #mK{display:none}@keyframes flits{from{background:#7df3d240}}.flits{animation:flits 1.6s;border-radius:16px}
 @container(min-width:560px){.ovk .num{font-size:26px}.kal{gap:7px}.kal .kd{min-height:86px;align-items:flex-start;padding:7px 8px 8px}.kal .wd{text-align:left;padding-left:9px}.kal .av{width:28px;height:28px;border-radius:9px;font-size:13px}.kal .ls .lr:nth-child(3){display:block}.kal .bd{font-size:14px}.kal .lo{position:absolute;top:9px;right:8px}}
-@container(min-width:780px){.ovk{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@container(min-width:560px){.mw>button{display:grid;place-items:center;flex:none;width:34px;min-height:0;padding:0;border:0;background:none;border-radius:14px}.mw>button:disabled{opacity:.25;cursor:default}.mw>button svg{width:20px;height:20px}.mst{grid-auto-columns:calc((100% - 10px)/6);margin:0 2px}.mst button{grid-template-columns:auto auto;justify-content:space-between;justify-items:stretch;gap:7px 8px;padding:9px 14px 11px;min-height:56px;font-size:15px}.mst .num{font-size:15px;order:0}.mst i{grid-column:1/-1;height:8px}}
+@container(min-width:780px){.ovk{grid-template-columns:repeat(4,minmax(0,1fr))}.ovk:has(>:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}.ovk>:nth-child(3):last-child{grid-column:auto}}
 @container(min-width:840px){.kal .kd{min-height:104px;padding:9px 10px 10px}.kal .wd{padding-left:12px}.kal .ls{flex-direction:column;gap:4px;width:100%}.kal .ls .lr,.kal .ls .lr:nth-child(3){display:flex;align-items:center;gap:7px;margin:0;min-width:0}.kal .av{width:22px;height:22px;border-radius:7px;font-size:11px;box-shadow:none}.kal em{display:block;font-size:13.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.kal .mr{color:var(--soft);width:100%;text-align:left;padding-left:29px}.kal .bd{font-size:15px;padding-top:4px}}
 #map b{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
 /* onderaan */
@@ -172,9 +177,9 @@ window.LS=window.TILLY_DATA?(m=>{const w=()=>naar({type:'bewaar',data:JSON.strin
 .mac .pay{flex:none;display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:0 12px;align-items:center;padding:9px 14px 9px 10px;border-radius:16px;width:100%}
 .mac .pay .av{grid-row:1/3;width:38px;height:38px;border-radius:12px;font-size:16px}.mac .pay b{margin:0;height:auto;grid-column:2;grid-row:1;white-space:nowrap;text-overflow:ellipsis}.mac .pay .num{margin:0;font-size:16px;grid-column:3;grid-row:1/3}.mac .pay .when{grid-column:2;grid-row:2;font-size:13px}
 .mac .note{border-radius:18px;padding:14px 16px}
-.mac #ov>.hd{margin:34px 0 14px}.mac main,.mac .top,.mac #dm{max-width:none}.mac [data-s=home]:not([hidden]){grid-template-columns:minmax(0,1fr) clamp(290px,26vw,480px)}.mac .note:last-child{margin-bottom:0}.mac #ov{grid-column:1/-1}.mac #ovR{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 44px;align-items:start}.mac #ovD{scroll-margin-bottom:24px}.mac .ovk button{padding:14px 18px;border-radius:20px}.mac .kal button.kd{min-height:80px;padding:5px 2px 6px;border-radius:14px}.mac .kal .av{width:24px;height:24px;border-radius:8px;font-size:12px}
+.mac #ov>.hd{margin:34px 0 14px}.mac main,.mac .top,.mac #dm{max-width:none}.mac [data-s=home]:not([hidden]){grid-template-columns:minmax(0,1fr) clamp(290px,26vw,480px)}.mac .note:last-child{margin-bottom:0}.mac #ov{grid-column:1/-1}.mac #ovD .dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:0 44px}.mac #ovD .dl .it:not(.soon){border-top:1px solid #ffffff14}.mac #ovD{scroll-margin-bottom:24px}.mac .ovk button{padding:14px 18px;border-radius:20px}.mac .kal button.kd{min-height:80px;padding:5px 2px 6px;border-radius:14px}.mac .kal .av{width:24px;height:24px;border-radius:8px;font-size:12px}
 @container(min-width:560px){.mac .kal button.kd{min-height:86px;padding:7px 8px 8px}.mac .kal .av{width:28px;height:28px;border-radius:9px;font-size:13px}}
-.mac .rij .av{width:34px;height:34px;border-radius:11px;font-size:15px}.mac .mb6 button{min-height:36px;padding:0 8px}.mac .mb6 button:hover:not([aria-pressed=true]){background:#ffffff0f}.mac #mK{display:grid}.mac .kal button.kd:hover{background:#ffffff24}
+.mac .rij .av{width:34px;height:34px;border-radius:11px;font-size:15px}.mac .mw>button{padding:0;min-height:0}.mac .mw>button:disabled{background:none}.mac .mst button{padding:9px 14px 11px;min-height:54px}.mac .mst button:hover:not([aria-pressed=true]){background:#ffffff12}@container(max-width:559px){.mac .mst button{padding:8px 5px}}.mac #mK{display:grid}.mac .kal button.kd:hover{background:#ffffff24}
 @container(min-width:840px){.mac .kal button.kd{min-height:104px;padding:9px 10px 10px}.mac .kal .av{width:22px;height:22px;border-radius:7px;font-size:11px}}
 .mac [data-s=cal]:not([hidden]){display:block}.mac [data-s=cal]>.ka{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 44px}.mac [data-s=cal]>.ka>*{grid-column:1}.mac [data-s=cal]>.ka>#yr{grid-column:2;grid-row:1/5;margin:0;align-self:end}.mac [data-s=cal]>.kb{margin-top:34px}
 .mac #mL{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 44px;align-items:start}.mac #mL .hd{margin-top:0}.mac #mL .sc+.sc{margin-top:34px}.mac #mL .k1:only-child{grid-column:1/-1;columns:2;column-gap:44px}.mac #mL .k1:only-child .hd{column-span:all}.mac #mL .it{break-inside:avoid}
@@ -224,8 +229,8 @@ window.LS=window.TILLY_DATA?(m=>{const w=()=>naar({type:'bewaar',data:JSON.strin
  </div>
  <div id="ov" hidden>
  <div class="hd"><h2 id="ovT"></h2><button data-go="cal" data-ov>Agenda</button></div>
- <div class="kbx"><div class="ovk" id="ovK"></div></div>
- <div class="kbx"><div class="kal" id="ovC" role="group"></div></div><div id="ovR"><div id="ovD" aria-live="polite"></div><div class="mbx"><div class="dgh"><h3>Komende maanden</h3></div><div class="mb6" id="ovM" role="group" aria-label="Kies een maand"></div></div></div>
+ <div class="kbx"><div class="mw"><button id="ovP" aria-label="Vorige maanden"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button><div class="mst" id="ovM" role="group" aria-label="Kies een maand"></div><button id="ovN" aria-label="Volgende maanden"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button></div><div class="ovk" id="ovK"></div></div>
+ <div class="kbx"><div class="kal" id="ovC" role="group"></div></div><div id="ovR"><div id="ovD" aria-live="polite"></div></div>
  </div>
 </section>
 <section data-s="list" hidden>
@@ -475,19 +480,33 @@ function kal(m,sel,at){const t=iso(now()),y=m.getFullYear(),k=m.getMonth(),D={},
     if(!l.length){h+=`<div class="kd${nu}">${dn}${lo}</div>`;continue}const op=l.filter(o=>!paid(o)),r=op.some(rood);
     h+=`<button class="kd${nu}${!op.length?' ok':r?' soon':''}${r&&days(e)<0?' late':''}" data-${at}="${i}"${sel?` aria-pressed="${sel===i}"`:''} aria-label="${esc(`${dlang(e)}, ${l.length} ${l.length===1?'betaling':'betalingen'}, ${eur(tt(l))}${op.length?'':', betaald'}`)}">${dn}${lo}<span class="ls">${l.slice(0,3).map(o=>`<span class="lr">${av(o.x)}<em>${esc(o.x.name)}</em></span>`).join('')}${l.length>3?`<em class="mr">+${l.length-3} meer</em>`:''}</span><span class="bd">${'€\u00a0'+Math.round(tt(op.length?op:l)).toLocaleString('nl-BE')}</span></button>`}
   return h}
+/* de strook: 12 maanden, 6 tegelijk; schuiven met trackpad, vinger of pijltjes */
+const zacht=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
+function pijl(){const e=$('ovM'),m=e.scrollWidth-e.clientWidth;$('ovP').disabled=e.scrollLeft<4;$('ovN').disabled=e.scrollLeft>m-4}
+$('ovM').addEventListener('scroll',pijl,{passive:true});new ResizeObserver(pijl).observe($('ovM'));
+$('ovP').onclick=()=>$('ovM').scrollBy({left:-$('ovM').clientWidth,behavior:zacht()});$('ovN').onclick=()=>$('ovM').scrollBy({left:$('ovM').clientWidth,behavior:zacht()});
+$('ovM').addEventListener('keydown',e=>{const d={ArrowLeft:'previousElementSibling',ArrowRight:'nextElementSibling'}[e.key],b=d&&e.target.closest('button')?.[d];if(b){e.preventDefault();b.click()}});
+/* alleen het maandwoord kantelt: vooruit rolt het omhoog, terug rolt het omlaag */
+let km=null;function kantel(w,m){const h=$('ovT');let k=h.querySelector('.kw');if(!k){h.innerHTML='<span class="kw"></span> in beeld';k=h.firstChild}if(k.dataset.w===w)return;const oud=k.dataset.w&&k.lastElementChild,r=km&&m<km?-1:1;km=m;k.dataset.w=w;
+  while(k.firstElementChild&&k.firstElementChild!==oud)k.firstElementChild.remove();const n=document.createElement('span');n.textContent=w;
+  if(!oud||!n.animate||!h.offsetWidth||matchMedia('(prefers-reduced-motion:reduce)').matches){oud&&oud.remove();k.append(n);return}
+  oud.getAnimations().forEach(a=>a.cancel());const a=oud.offsetWidth;oud.setAttribute('aria-hidden','true');k.append(n);const b=n.offsetWidth;
+  k.animate([{width:a+'px'},{width:b+'px'}],{duration:420,easing:'cubic-bezier(.3,.8,.3,1)'});
+  oud.animate([{transform:'rotateX(0)',opacity:1},{transform:`rotateX(${r*95}deg)`,opacity:0}],{duration:260,easing:'cubic-bezier(.5,0,.9,.5)',fill:'forwards'}).onfinish=()=>oud.remove();
+  n.animate([{transform:`rotateX(${r*-95}deg)`,opacity:0},{transform:`rotateX(${r*12}deg)`,opacity:1,offset:.7},{transform:'rotateX(0)',opacity:1}],{duration:520,delay:130,easing:'cubic-bezier(.2,.7,.3,1)',fill:'backwards'})}
 function maand(){$('ov').hidden=!items.length;if(!items.length)return;const m=om||defM(),t=now(),mn=m.toLocaleDateString('nl-BE',{month:'long'}),l=dues(m).sort((a,b)=>a.d-b.d),T=tt(l),P=tt(l.filter(paid)),ex=l.filter(o=>o.x.per!==1).sort((a,b)=>mine(b.x)-mine(a.x)),c=calc(),kort=c.free<-.005;
-  $('ovT').textContent=mn[0].toUpperCase()+mn.slice(1)+' in beeld';
+  kantel(mn[0].toUpperCase()+mn.slice(1),m);
   const tg=(go,k,v,s,r='',b='')=>`<button data-go="${go}"${go==='cal'?' data-ov':''}><span class="soft">${k}</span><span class="num${r}">${v}</span>${b}<span class="soft">${s}</span></button>`;
   $('ovK').innerHTML=tg('cal','Nog te betalen',eur(Math.max(0,T-P)),`${eur(P)} van ${eur(T)} betaald`,'',`<div class="gb"><i style="width:${T?P/T*100:0}%"></i></div>`)
     +(ex.length?tg('cal',`Extra in ${mn}`,eur(tt(ex)),`Komt niet elke maand. ${ex.length>1?'Het grootste is ':''}${esc(ex[0].x.name)}.`):tg('cal','Een gewone maand',eur(T),`Geen extra rekeningen in ${mn}.`))
     +(c.amt>0?tg('loon',kort?'Je komt tekort':'Vrij te besteden',eur(Math.abs(c.free)),`Van je loon op ${dlang(c.P)}, na je rekeningen${c.save?' en sparen':''}.`,kort?' rd':'')+(c.save?tg('loon','Opzij om te sparen',eur(c.save),`Naar ${esc(eenP()?c.G[0].name||'je spaarpot':(c.G[0].name||'pot 1')+' en '+(c.G[1].name||'pot 2'))}.`):''):tg('loon','Je loon','Nog leeg','Vul je uren in, dan zie je wat je vrij hebt.'));
   const dg=[...new Set(l.map(o=>iso(o.d)))];if(!dg.includes(od))od=dg.find(d=>l.some(o=>iso(o.d)===d&&!paid(o)&&o.d>=t))||dg[0]||null;
   $('ovC').setAttribute('aria-label','Betalingen in '+mn);$('ovC').innerHTML=kal(m,od||'-','od');
-  const q=l.filter(o=>iso(o.d)===od);$('ovD').innerHTML=q.length?`<div class="dgh"><h3>${pd(od).toLocaleDateString('nl-BE',{weekday:'long',day:'numeric',month:'long'})}</h3><b class="num">${eur(tt(q))}</b></div>${q.map(rij).join('')}`:`<p class="soft" style="margin-top:26px">Geen betalingen in ${mn}.</p>`;
-  const Y=Array.from({length:6},(_,i)=>{const b=defM(),d=new Date(b.getFullYear(),b.getMonth()+i,1);return{d,T:tt(dues(d))}}),mx=Math.max(1,...Y.map(y=>y.T));
-  $('ovM').innerHTML=Y.map(y=>`<button data-om="${ym(y.d)}" aria-pressed="${ym(y.d)===ym(m)}"><span>${y.d.toLocaleDateString('nl-BE',{month:'short'}).replace('.','')}</span><i style="width:${(y.T/mx*100).toFixed(1)}%"></i><span class="num">${r0(y.T)}</span></button>`).join('')}
+  const q=l.filter(o=>iso(o.d)===od);$('ovD').innerHTML=q.length?`<div class="dgh"><h3>${pd(od).toLocaleDateString('nl-BE',{weekday:'long',day:'numeric',month:'long'})}</h3><b class="num">${eur(tt(q))}</b></div><div class="dl">${q.map(rij).join('')}</div>`:`<p class="soft" style="margin-top:26px">Geen betalingen in ${mn}.</p>`;
+  const Y=Array.from({length:12},(_,i)=>{const b=defM(),d=new Date(b.getFullYear(),b.getMonth()+i,1);return{d,T:tt(dues(d))}}),mx=Math.max(1,...Y.map(y=>y.T));
+  const oM=$('ovM'),sl=oM.scrollLeft;$('ovM').innerHTML=Y.map(y=>{const n=y.d.toLocaleDateString('nl-BE',{month:'short'}).replace('.','');return `<button data-om="${ym(y.d)}" aria-pressed="${ym(y.d)===ym(m)}" aria-label="${esc(y.d.toLocaleDateString('nl-BE',{month:'long',year:'numeric'}))}, ${eur(y.T)}"><b>${n}</b><span class="num">${r0(y.T)}</span><i><u style="width:${(y.T/mx*100).toFixed(1)}%"></u></i></button>`}).join('');oM.scrollLeft=sl;pijl()}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const D=b.dataset,fo=s=>document.querySelector(s)?.focus({preventScroll:true});
-  if(D.od){od=D.od;maand();fo(`[data-od="${D.od}"]`);$('ovD').scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}else if(D.om){const[y,k]=D.om.split('-');om=new Date(+y,k-1,1);od=null;maand();fo(`[data-om="${D.om}"]`)}
+  if(D.od){od=D.od;maand();fo(`[data-od="${D.od}"]`);$('ovD').scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}else if(D.om){const[y,k]=D.om.split('-');om=new Date(+y,k-1,1);od=null;maand();fo(`[data-om="${D.om}"]`);const e=$('ovM'),q=e.querySelector('[aria-pressed=true]');if(q){const l=q.offsetLeft,w=q.offsetWidth;if(l<e.scrollLeft-2)e.scrollTo({left:l,behavior:zacht()});else if(l+w>e.scrollLeft+e.clientWidth+2)e.scrollTo({left:l+w-e.clientWidth,behavior:zacht()})}}
   else if('ov'in D)vm=om;
   else if(D.ad){const r=[...document.querySelectorAll(`#mL [data-dag="${D.ad}"]`)];r[0]?.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});r.forEach(x=>{x.classList.remove('flits');x.offsetWidth;x.classList.add('flits')})}});
 /* aankopen van deze week */
@@ -634,7 +653,7 @@ $('ilO').onclick=tillySlot;rest(true);$('ilN').value=naam()})();
 </script>
 <script>
 /* updates */
-if(window.TILLY_DATA)(()=>{const $=i=>document.getElementById(i),nr='1.4';let wacht=null;if(nr)$('upT').textContent=`Je hebt versie ${nr}. Tilly kijkt bij het opstarten zelf of er iets nieuws is.`;
+if(window.TILLY_DATA)(()=>{const $=i=>document.getElementById(i),nr='1.5';let wacht=null;if(nr)$('upT').textContent=`Je hebt versie ${nr}. Tilly kijkt bij het opstarten zelf of er iets nieuws is.`;
 const T={nieuw:['Er is een nieuwe Tilly',0,1],bezig:['Bijwerken',"Even geduld, dit duurt een paar seconden.",0],actueel:['Je bent mee','Je hebt de nieuwste versie.',0],dmg:['Er is een nieuwe Tilly','Deze keer moet je de app zelf opnieuw installeren. Vraag de nieuwe versie aan wie je Tilly gaf.',0],fout:['Dat lukte niet','Kijk of je internet hebt en probeer het straks opnieuw.',0],later:['Nog even wachten','De update staat bijna klaar. Probeer het over vijf minuten opnieuw.',0]};
 window.tillyUpdate=m=>{if(document.documentElement.classList.contains('slot')){wacht=m;return}const t=T[m.soort];if(!t)return;$('upH').textContent=t[0];$('upP').textContent=m.tekst||t[1];$('upJ').hidden=!t[2];$('upN').hidden=m.soort==='bezig';$('upN').textContent=t[2]?'Later':'Sluiten';if(!$('upd').open){if(m.soort==='nieuw'&&document.querySelector('dialog[open]')){wacht=m;return}$('upd').showModal()}};
 window.tillyNaLogin=()=>{if(wacht){const m=wacht;wacht=null;tillyUpdate(m)}};
