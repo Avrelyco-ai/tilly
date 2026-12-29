@@ -1,7 +1,7 @@
 {
- "versie": 3,
+ "versie": 4,
  "schil": 1,
- "sha256": "4faad9c7231d5237dd01c4e88299d2088a984ef4e63bd96d7e84a5b1750eec10",
- "tekst": "Versie 1.1\nLange namen passen nu in hun vak.\nOok kleinere vakken tonen een logo.",
- "naam": "1.1"
+ "sha256": "439996f3720241094525f30118d961990c8ee3ebd2fe0100f297cf60e867de18",
+ "tekst": "Versie 1.2\nMeerdere bestanden tegelijk inladen, en Tilly herkent zelf je bank.\nJe kiest zelf of je met een of twee spaarpotten werkt.",
+ "naam": "1.2"
 }
