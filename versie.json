@@ -1,7 +1,7 @@
 {
- "versie": 7,
+ "versie": 8,
  "schil": 1,
- "sha256": "a6ada9f3aaac9d060a2df17df2be671637c0991ecc3dedbc10794f637b011b56",
- "tekst": "Versie 1.5\nOp Start staan de maanden nu in een strook onder de titel, een heel jaar ver. Schuif opzij of gebruik de pijltjes. Klik op een maand en alles eronder springt mee.",
- "naam": "1.5"
+ "sha256": "cf1e947bf45012b527fa079c8e63bbad582b32cf4ebf323eb85d03951f98e5d0",
+ "tekst": "Versie 1.6\nNieuw: bij Import vind je een knop Privacy, met in gewone taal wat er met je gegevens gebeurt.",
+ "naam": "1.6"
 }
