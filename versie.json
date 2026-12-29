@@ -1,6 +1,6 @@
 {
- "versie": 1,
+ "versie": 2,
  "schil": 1,
- "sha256": "b507da72989b293bbcac39d6bddb704ae43969b8228e833d25e61c632c9189af",
- "tekst": "Eerste versie met updates."
+ "sha256": "d9e9b3f8ece16311013ae1c8e979b20c4e3d9f049988a74111df07cd9bc84d9e",
+ "tekst": "Lange namen passen nu in hun vak.\nOok kleinere vakken tonen een logo."
 }
