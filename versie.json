@@ -1,7 +1,7 @@
 {
- "versie": 4,
+ "versie": 5,
  "schil": 1,
- "sha256": "439996f3720241094525f30118d961990c8ee3ebd2fe0100f297cf60e867de18",
- "tekst": "Versie 1.2\nMeerdere bestanden tegelijk inladen, en Tilly herkent zelf je bank.\nJe kiest zelf of je met een of twee spaarpotten werkt.",
- "naam": "1.2"
+ "sha256": "f4ab6e1f06999ae2a4138a8b32ac9163e8b5b0cc7c4ff82628edfee8761c1b5a",
+ "tekst": "Versie 1.3\nBestanden van ING en Keytrade worden beter gelezen.\nZie je een vaste kost niet vanzelf, dan kies je ze nu zelf uit al je betalingen.",
+ "naam": "1.3"
 }
