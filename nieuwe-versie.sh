@@ -1,5 +1,5 @@
 #!/bin/bash
-# Zet een nieuwe versie van Tilly klaar nadat je index.html aanpaste.
+# Zet een nieuwe versie van Teljo klaar nadat je index.html aanpaste.
 # Gebruik: bash nieuwe-versie.sh "Wat er nieuw is"
 set -eu
 cd "$(dirname "$0")"

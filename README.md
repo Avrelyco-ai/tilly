@@ -1,8 +1,8 @@
-# Tilly
+# Teljo
 
-Hier haalt de app Tilly haar updates op.
+Hier haalt de app Teljo (vroeger Tilly) haar updates op.
 
-- `index.html`: het scherm van Tilly
+- `index.html`: het scherm van Teljo
 - `versie.json`: het nummer van de nieuwste versie en wat er nieuw is
 - `nieuwe-versie.sh`: zet een nieuwe versie klaar nadat `index.html` is aangepast
 
