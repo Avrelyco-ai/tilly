@@ -1,7 +1,7 @@
 {
- "versie": 9,
+ "versie": 10,
  "schil": 1,
- "sha256": "58824fa671b95393286af9e8d6d27760bcc8baeab32d9a063134f6a7772072a5",
- "tekst": "Versie 1.7\nTilly heet voortaan Teljo. Al je gegevens staan nog waar ze stonden.",
- "naam": "1.7"
+ "sha256": "523fc150ae4fc63a95d93a7c29c28a2395723df1c9c958896ddd069ef3d7ac39",
+ "tekst": "Versie 1.8\nHet schuifje veert nu mee.\nVerwijderen doe je door de knop even ingedrukt te houden.\nJe ziet hoe ver het lezen van je bestanden staat.\nZoeken schuift open als je op het vergrootglas tikt.",
+ "naam": "1.8"
 }
