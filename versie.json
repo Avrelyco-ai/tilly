@@ -1,7 +1,7 @@
 {
- "versie": 10,
+ "versie": 11,
  "schil": 1,
- "sha256": "523fc150ae4fc63a95d93a7c29c28a2395723df1c9c958896ddd069ef3d7ac39",
- "tekst": "Versie 1.8\nHet schuifje veert nu mee.\nVerwijderen doe je door de knop even ingedrukt te houden.\nJe ziet hoe ver het lezen van je bestanden staat.\nZoeken schuift open als je op het vergrootglas tikt.",
- "naam": "1.8"
+ "sha256": "738cd4d69886f77cbbfeffcb5aea38b967ee3c7b9534eca4e83388dff5846d2c",
+ "tekst": "Versie 1.9\nNieuw: de januari-check.\nTik op Start op het kaartje en ga je abonnementen één voor één af: houden of weg.\nOp het einde zie je wat je per jaar bespaart.\nTeljo onthoudt wat je nog moet opzeggen.",
+ "naam": "1.9"
 }
