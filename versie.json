@@ -1,7 +1,7 @@
 {
- "versie": 11,
+ "versie": 12,
  "schil": 1,
- "sha256": "738cd4d69886f77cbbfeffcb5aea38b967ee3c7b9534eca4e83388dff5846d2c",
- "tekst": "Versie 1.9\nNieuw: de januari-check.\nTik op Start op het kaartje en ga je abonnementen één voor één af: houden of weg.\nOp het einde zie je wat je per jaar bespaart.\nTeljo onthoudt wat je nog moet opzeggen.",
- "naam": "1.9"
+ "sha256": "bc46e9f2fd62391a1cfab8a283f684e771273841ef96aba0753882be4674b379",
+ "tekst": "Versie 2.0\nNieuw: Teljo spreekt nu ook Engels.\nKies je taal bij Import, onder Taal. Of tik op NL of EN als je inlogt.\nWat je zelf invulde, blijft zoals het is.",
+ "naam": "2.0"
 }
